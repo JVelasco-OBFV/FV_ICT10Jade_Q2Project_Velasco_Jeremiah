@@ -61,7 +61,7 @@ def add_brand (e):
     display(f'Number of Members: {total_members}',target="output1")
 
 def checkname(e):
-    name_list1 = ['Raina Agcaoili', 'Immanuel Arce', 'Jerald Aguilar', 'Kassidy Santos', 'Glenn Alcantara', 'Arthur Fernandez', 'Meagan Escano', 'Michelle Acosta', 'Aimee Catubig', 'Inez Estillore', 'Hayden Alonzo', 'Reid Cunanan', 'Tyra Garcia']
+    name_list1 = ['raina agcaoili', 'immanuel Arce', 'jerald Aguilar', 'jassidy santos', 'glenn alcantara', 'arthur fernandez', 'meagan escano', 'michelle Acosta', 'aimee catubig', 'inez estillore', 'hayden alonzo', 'reid cunanan', 'tyra garcia']
     firstname = document.getElementById("firstname").value
     lastname = document.getElementById("lastname").value
     fullname = (f'{firstname} {lastname}')
